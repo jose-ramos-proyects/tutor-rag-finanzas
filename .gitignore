@@ -1,0 +1,5 @@
+.env
+texto_extraido.txt
+indice.npy
+__pycache__/
+*.pdf
